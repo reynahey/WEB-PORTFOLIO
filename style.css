@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #3191eb;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: rgb(95, 186, 223);
+    padding: 30px;
+    text-align: center;
+}
+
+.section {
+    background: rgb(81, 194, 223);
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-radius: 5px;
+}
+
+.profile-img {
+    width: 220px;        /* rectangle width */
+    height: 280px;       /* rectangle height */
+    border-radius: 8px;  /* small curve, still rectangle */
+    object-fit: cover;   /* prevents image distortion */
+    display: block;
+    margin: 15px 0;
+}
+
+
+h2 {
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 5px;
+}
+
+.project {
+    background: #eef;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ddd;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: rgb(13, 77, 136);
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.about-text {
+    margin: 8px 0;
+    line-height: 1.6;
+    color: rgb(81, 194, 223);
+       color: rgb(13, 77, 136);
+}
+
+.project {
+    background: #eef;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.reflection p {
+    background: #eef6fb;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
